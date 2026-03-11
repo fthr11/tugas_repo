@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <svg xmlns="http://www.w3.org/2000/svg" width="700" height="320" viewBox="0 0 700 320">
+        <!-- Definisi Gradien dan Filter -->
+        <defs>
+
+            <linearGradient id="gradKuningMerah" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FFD700" />
+                <stop offset="100%" stop-color="#FF2200" />
+            </linearGradient>
+
+            <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="6" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.5" />
+            </filter>
+        </defs>
+
+        <!-- Persegi Panjang -->
+        <rect x="40" y="90" width="180" height="110" fill="blue" fill-opacity="0.7" stroke="red" stroke-width="5"
+            stroke-dasharray="14 6" rx="4" />
+
+        <text x="130" y="75" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">
+            1. Persegi Panjang
+        </text>
+
+        <!-- Lingkaran + Gradien + Teks -->
+        <circle cx="360" cy="150" r="90" fill="url(#gradKuningMerah)" />
+
+        <text x="360" y="158" text-anchor="middle" dominant-baseline="middle" font-weight="bold" fill="white"
+            letter-spacing="4" style="text-shadow: 1px 2px 4px rgba(0,0,0,0.4);">SVG</text>
+
+        <text x="360" y="75" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">
+            2. Lingkaran + Gradien + Teks
+        </text>
+
+        <!-- Persegi Drop Shadow -->
+        <rect x="530" y="90" width="120" height="120" fill="#2ECC40" stroke="#111111" stroke-width="3"
+            filter="url(#dropShadow)" rx="4" />
+
+        <text x="590" y="75" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">
+            3. Persegi Drop Shadow
+        </text>
+
+        <text x="350" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#222" letter-spacing="1">
+            Contoh Bentuk-Bentuk SVG
+        </text>
+        <line x1="80" y1="40" x2="620" y2="40" stroke="#aaa" stroke-width="1" stroke-dasharray="4 3" />
+
+    </svg>
+</body>
+
+</html>
